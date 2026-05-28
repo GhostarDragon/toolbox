@@ -1,0 +1,15 @@
+{
+  "id": "com.example.text_case",
+  "name": "文本大小写转换",
+  "description": "将文本转换为大写、小写、首字母大写等格式",
+  "version": "1.0.0",
+  "author": "Example Author",
+  "email": "author@example.com",
+  "homepage": "https://github.com/yourname/example_toolbox_plugin",
+  "icon": "text_fields",
+  "tags": ["text", "case", "convert"],
+  "category": "text",
+  "minAppVersion": "1.0.0",
+  "dependencies": [],
+  "entryPoint": "lib/example_plugin.dart"
+}

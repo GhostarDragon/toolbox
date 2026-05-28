@@ -1,0 +1,19 @@
+name: number_base_converter
+description: A toolbox plugin for number base conversion (binary, octal, decimal, hex)
+version: 1.0.0
+homepage: https://github.com/example/number_base_converter
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

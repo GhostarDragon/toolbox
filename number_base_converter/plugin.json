@@ -1,0 +1,23 @@
+{
+  "id": "com.example.number_base_converter",
+  "name": "进制转换",
+  "description": "支持二进制、八进制、十进制、十六进制之间的相互转换",
+  "version": "1.0.0",
+  "author": "Toolbox",
+  "type": "converter",
+  "icon": "calculate",
+  "tags": ["number", "base", "binary", "hex", "convert"],
+  "category": "developer",
+  "fields": [
+    {
+      "id": "input",
+      "label": "输入数值",
+      "hint": "例如: 255, FF, 11111111",
+      "maxLines": 1
+    }
+  ],
+  "logic": {
+    "operation": "number_base",
+    "fromBase": 10
+  }
+}
